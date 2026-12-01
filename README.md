@@ -58,7 +58,7 @@ Built for low overhead on mid-range rigs and quiet operation on fresh accounts.
 | **7 days** | **$20 USD** | Best value per day short-term |
 | **Lifetime** | **$50 USD** | All future updates included · bound to one HWID |
 
-Payment via Discord — crypto, PayPal F&F, or card through middleman. Open a ticket in [the Discord](https://discord.gg/PYfahKJ6jK) and a staff member will DM you.
+Payment via Discord — PayPal OR PayPal Giftcard Open a ticket in [the Discord](https://discord.gg/PYfahKJ6jK) and a staff member will DM you.
 
 Key activates instantly on first launch. One license = one machine (changing hardware requires a reset ticket).
 
